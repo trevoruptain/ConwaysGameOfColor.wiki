@@ -17,3 +17,7 @@ In Conway's Game of Color, users will be greeted with a predetermined state or m
 * Seed random squares by clicking a button
 
  While Conway's Game of Life is typically played on a grid of infinite height and width, this version will have a fixed height and width. Instead of having out of bounds areas, a border cell's neighbors will include the corresponding border cells on the opposite side of the board. This means that moving shapes, such as glider, will reappear on the opposite side of the screen once they hit the edge.
+
+## Wireframe
+
+This app will consist of a single screen with the simulation canvas over a background image. At the bottom right of the canvas, there will be a container for user controls. This will contain the button for random seeding, as well as the options for adding predetermined states.
