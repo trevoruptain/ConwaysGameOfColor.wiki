@@ -8,3 +8,12 @@ Conway's Game of Life is a zero player game devised by mathematician John Conway
 4. Any dead cell with exactly three live neighbors becomes a live cell, as if by reproduction.
 
 This project will be an interactive, browser-based version of Conway's Game where a cell's color is determined by the average of its neighbors. This will create a visually pleasing effect, especially as groups of cells merge into one another. The Game of Color is intended to be used in the hero area of a website, with predetermined patterns or messages written into the grid. Since the grid itself is invisible, the game can overlay a background image. Users will be able to interact with the game by inserting a select number predetermined shapes into the grid at any point. The predetermined shapes will be automata known for interesting behavior, such as a [gun](https://en.wikipedia.org/wiki/Gun_(cellular_automaton)).
+
+## Functionality & MVP
+
+In Conway's Game of Color, users will be greeted with a predetermined state or message written into the grid. They will be able to interact with the game in one of two ways:
+
+* Inserting a predetermined shape into the board, such as a glider, tumbler, or lightweight spaceship
+* Seed random squares by clicking a button
+
+ While Conway's Game of Life is typically played on a grid of infinite height and width, this version will have a fixed height and width. Instead of having out of bounds areas, a border cell's neighbors will include the corresponding border cells on the opposite side of the board. This means that moving shapes, such as glider, will reappear on the opposite side of the screen once they hit the edge.
