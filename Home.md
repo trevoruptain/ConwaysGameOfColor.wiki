@@ -32,13 +32,12 @@ This project will be implemented with the following technologies:
 * HTML5 Canvas for DOM manipulation and rendering
 * Webpack to bundle and serve up the various scripts
 
-In addition to the webpack entry file, there will be five scripts involved in this project:
+In addition to the webpack entry file, there will be four scripts involved in this project:
 
 * `board.js`: this script will handle the logic for creating and updating the necessary DOM elements
-* `game.js`: this script will handle the logic for running the game
-* `view.js`: this script will translate the game logic and render it to the screen
+* `view.js`: this script will run the game and render it to the screen
 * `util.js`: this script will hold objects representing the initial state of the board and automata which can be added during play
-* `main.js`: this entry file will initialize a new game and canvas view.
+* `main.js`: the entry file will create a new game view and attach it to the root element
 
 ## Implementation Timeline
 
