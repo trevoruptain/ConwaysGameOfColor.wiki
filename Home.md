@@ -46,7 +46,34 @@ In addition to the webpack entry file, there will be three scripts involved in t
 
 ### Day 1
 
-Setup all necessary Node modules, including getting webpack up and running. Create webpack.config.js as well as package.json. Write a basic entry file and incorporate the above scripts. Goals for the day:
+Setup all necessary Node modules, including getting webpack up and running. Create `webpack.config.js` as well as `package.json`. Write a basic entry file and incorporate the above scripts. Goals for the day:
 
 * Get a green bundle with webpack
 * Run a basic version of the game in the browser
+
+### Day 2
+
+Add color to the cells. Refactor the code so that a border cell's neighbors will include the corresponding border cells on the opposite side of the board. Goals for the day:
+
+* Write logic for colliding color
+* Run a version of the game with color properties
+* Run a version of the game with wrapping
+
+### Day 3
+
+Add the option for random seeding. Add the ability for users to add predetermined automata. Incorporate the logic for both into `game.js`. Goals for the day:
+
+* Write a method that populates random squares based on seed value
+* Write position objects for 6 predetermined automata
+* Create hover PNGs in the image of the automatas that remain attached to the pointer until click
+* Create a hover method when selecting automata to show which cell the automata will be placed on
+* Add automata at appropriate point in the render method
+
+### Day 4
+
+Test project for functionality and edge cases. Add background images and some options for preconfigured text. Goals for the day:
+
+* Ensure that the game cannot be broken by user interaction
+* Run a beautified version of the game with example text
+* Adjust seed values for optimized interesting results
+
