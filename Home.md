@@ -45,3 +45,8 @@ In addition to the webpack entry file, there will be three scripts involved in t
 * Write the game logic in JavaScript
 
 ### Day 1
+
+Setup all necessary Node modules, including getting webpack up and running. Create webpack.config.js as well as package.json. Write a basic entry file and incorporate the above scripts. Goals for the day:
+
+* Get a green bundle with webpack
+* Run a basic version of the game in the browser
