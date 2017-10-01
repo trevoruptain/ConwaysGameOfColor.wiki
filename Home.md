@@ -77,3 +77,8 @@ Test project for functionality and edge cases. Add background images and some op
 * Run a beautified version of the game with example text
 * Adjust seed values for optimized interesting results
 
+# Bonus Features
+
+* Add additional preconfigured automata
+* Improve color logic so that color changes randomly once a color has persisted for multiple turns
+* Add controls to pause and play the game
