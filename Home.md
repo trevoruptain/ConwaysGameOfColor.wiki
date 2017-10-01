@@ -32,7 +32,7 @@ This project will be implemented with the following technologies:
 * HTML5 Canvas for DOM manipulation and rendering
 * Webpack to bundle and serve up the various scripts
 
-In addition to the webpack entry file, there will be three scripts involved in this project:
+In addition to the webpack entry file, there will be four scripts involved in this project:
 
 * `board.js`: this script will handle the logic for creating and updating the necessary DOM elements
 * `game.js`: this script will handle the logic for running the game
