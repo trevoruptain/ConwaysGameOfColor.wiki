@@ -23,3 +23,15 @@ In Conway's Game of Color, users will be greeted with a predetermined state or m
 This app will consist of a single screen with the simulation canvas over a background image. At the bottom right of the canvas, there will be a container for user controls. This will contain the button for random seeding, as well as the options for adding predetermined states.
 
 ![Conway's Game of Color Wireframe](./wireframe.png)
+
+## Architecture and Technologies
+
+This project will be implemented with the following technologies:
+
+* Vanilla JavaScript for overall structure and game logic
+* HTML5 Canvas for DOM manipulation and rendering
+* Webpack to bundle and serve up the various scripts
+
+In addition to the webpack entry file, there will be four scripts involved in this project:
+
+* `board.js`: this script will handle the logic for creating and updating the necessary DOM elements.
