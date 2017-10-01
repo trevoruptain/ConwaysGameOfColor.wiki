@@ -29,7 +29,6 @@ This app will consist of a single screen with the simulation canvas over a backg
 This project will be implemented with the following technologies:
 
 * Vanilla JavaScript for overall structure and game logic
-* HTML5 Canvas for DOM manipulation and rendering
 * Webpack to bundle and serve up the various scripts
 
 In addition to the webpack entry file, there will be four scripts involved in this project:
