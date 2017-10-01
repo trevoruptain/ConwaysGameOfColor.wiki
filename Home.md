@@ -37,6 +37,7 @@ In addition to the webpack entry file, there will be three scripts involved in t
 * `board.js`: this script will handle the logic for creating and updating the necessary DOM elements
 * `game.js`: this script will handle the logic for running the game
 * `view.js`: this script will translate the game logic and render it to the screen
+* `util.js`: this script will hold objects representing the initial state of the board and automata which can be added during play
 
 ## Implementation Timeline
 
