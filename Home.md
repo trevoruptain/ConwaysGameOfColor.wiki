@@ -22,7 +22,7 @@ In Conway's Game of Color, users will be greeted with a predetermined state or m
 
 This app will consist of a single screen with the simulation canvas over a background image. At the bottom right of the canvas, there will be a container for user controls. This will contain the button for random seeding, as well as the options for adding predetermined states.
 
-![Conway's Game of Color Wireframe](./wireframe2.png)
+![Conway's Game of Color Wireframe](./wireframe3.png)
 
 ## Architecture and Technologies
 
