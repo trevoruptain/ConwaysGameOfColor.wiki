@@ -65,7 +65,7 @@ Add the option for random seeding. Add the ability for users to add predetermine
 
 * Write a method that populates random squares based on seed value
 * Write position objects for 6 predetermined automata
-* Create hover PNGs in the image of the automatas that remain attached to the pointer until click
+* Create a hover effect so that users know where they are adding additional automata
 * Create a hover method when selecting automata to show which cell the automata will be placed on
 * Add automata at appropriate point in the render method
 
